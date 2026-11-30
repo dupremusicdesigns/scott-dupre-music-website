@@ -29,7 +29,9 @@ export const QuoteReady = ( {
     , failure
     , onAccept
 }: QuoteReadyProps ) => {
-    const [ selectedIds, setSelectedIds ] = useState<ReadonlySet<string>>( new Set() );
+    const [ selectedIds, setSelectedIds ] = useState<ReadonlySet<string>>(
+        () => new Set( quote.options.filter( option => option.selected && !option.included ).map( option => option.id ) )
+    );
     const editable = quote.status === 'Sent';
     const preview = quote.preview === true;
     const toggle = ( optionId: string ) => {
