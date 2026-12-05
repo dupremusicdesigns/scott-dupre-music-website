@@ -96,6 +96,7 @@ export const QuoteExtras = ( {
                                         , outlineOffset: '3px'
                                     }
                                     , sm: { padding: '18px 20px' }
+                                    , ...( !editable && !selected && !option.included ? { _print: { display: 'none' } } : {} )
                                 } )
                             }
                         >
