@@ -5,6 +5,7 @@ import {
     , formatMoney
     , formatQuoteDate
 } from '../../../utils/quoteUtils';
+import { QuotePrintButton } from '../QuotePrint/QuotePrintButton';
 import { summaryHeadingStyles } from '../quoteStyles';
 
 type QuoteSummaryProps = {
@@ -218,6 +219,7 @@ export const QuoteSummary = ( {
                             >
                                 { describeAcceptance( quote ) }
                             </p>
+                            <QuotePrintButton />
                         </div>
                     )
             }
