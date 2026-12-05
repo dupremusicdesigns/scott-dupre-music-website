@@ -12,6 +12,7 @@ import { QuoteBanner } from '../QuoteBanner/QuoteBanner';
 import { QuoteExtras } from '../QuoteExtras/QuoteExtras';
 import { QuoteHero } from '../QuoteHero/QuoteHero';
 import { QuoteItems } from '../QuoteItems/QuoteItems';
+import { QuotePrintHeader } from '../QuotePrint/QuotePrintHeader';
 import { QuoteSummary } from '../QuoteSummary/QuoteSummary';
 
 type QuoteReadyProps = {
@@ -54,6 +55,7 @@ export const QuoteReady = ( {
                 preview && (
                     <p
                         role='status'
+                        data-no-print
                         className={
                             css( {
                                 paddingX: '16px'
@@ -74,9 +76,11 @@ export const QuoteReady = ( {
                     </p>
                 )
             }
-            <QuoteBanner imageUrl={ heroImageUrl }>
-                <QuoteHero quote={ quote } />
-            </QuoteBanner>
+            <div data-no-print>
+                <QuoteBanner imageUrl={ heroImageUrl }>
+                    <QuoteHero quote={ quote } />
+                </QuoteBanner>
+            </div>
             <div
                 className={
                     css( {
@@ -86,9 +90,11 @@ export const QuoteReady = ( {
                         , paddingTop: '44px'
                         , paddingBottom: '64px'
                         , sm: { paddingX: '28px' }
+                        , _print: { paddingTop: '0' }
                     } )
                 }
             >
+                <QuotePrintHeader quote={ quote } />
                 <div
                     className={
                         css( {
@@ -98,6 +104,10 @@ export const QuoteReady = ( {
                             , md: {
                                 gridTemplateColumns: 'minmax(0, 1fr) 340px'
                                 , gap: '44px'
+                            }
+                            , _print: {
+                                gridTemplateColumns: 'minmax(0, 1fr) 280px'
+                                , gap: '24px'
                             }
                         } )
                     }

@@ -55,3 +55,15 @@
         opacity: 0;
     }
 }
+
+@page {
+    margin: 0.5in;
+}
+
+@media print {
+    body > header,
+    body > footer,
+    [data-no-print] {
+        display: none !important;
+    }
+}
