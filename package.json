@@ -16,13 +16,13 @@
     "local:serve": "npx jiti scripts/local-server.ts"
   },
   "dependencies": {
-    "@base-ui/react": "^1.0.0",
-    "@pandacss/dev": "^1.11.1",
-    "dotenv": "^17.2.3",
+    "@base-ui/react": "^1.10.0",
+    "@pandacss/dev": "^1.12.3",
+    "dotenv": "^17.4.2",
     "logrocket": "^11.0.0",
-    "next": "^16.3.2",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0"
   },
   "overrides": {
@@ -40,21 +40,21 @@
     "qs": "^6.15.3"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.3",
+    "@eslint/eslintrc": "^3.3.7",
     "@types/node": "^25",
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.4",
-    "@typescript-eslint/eslint-plugin": "^8.50.0",
-    "@typescript-eslint/parser": "^8.50.0",
-    "eslint": "^9.39.2",
-    "eslint-config-next": "^16.3.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
     "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-import-newlines": "^1.4.0",
+    "eslint-plugin-import-newlines": "^1.4.1",
     "eslint-plugin-newline-destructuring": "^1.2.2",
     "eslint-plugin-no-autofix": "^2.1.0",
     "eslint-plugin-react": "^7.37.5",
-    "eslint-plugin-unused-imports": "^4.3.0",
-    "jiti": "^2.6.1",
+    "eslint-plugin-unused-imports": "^4.4.1",
+    "jiti": "^2.7.0",
     "typescript": "^5"
   }
 }
